@@ -1,12 +1,12 @@
 {
     "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
     "##": "Recommend using admin shell permissions to get post_install symlinks setup correctly",
-    "version": "1.4.5-ucrt64",
+    "version": "1.4.6-ucrt64",
     "description": "Astronomical image processing software",
     "homepage": "https://siril.org/",
     "license": "GPL-3.0",
-    "url": "https://free-astro.org/download/siril-1.4.5-ucrt64_win.zip",
-    "hash": "5e54c13c243e36343f0a7331998662cf349cefcd822158fc6515491c6e5528fd",
+    "url": "https://free-astro.org/download/siril-1.4.6-ucrt64_win.zip",
+    "hash": "1f6b7760234fb0ba747418dc5429ada8b88ff38b4f75a9dafdbee79dc8844119",
     "extract_dir": "siril",
     "bin": "bin\\siril-cli.exe",
     "shortcuts": [
