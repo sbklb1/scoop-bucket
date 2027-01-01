@@ -30,7 +30,7 @@
     ],
     "post_install": [
         "info 'Setting up symbolic links from D20 star database...'",
-        "$SrcDbDir = \"$dir\\..\\..\\d20\\current\"",
+        "$SrcDbDir = \"$dir\\..\\..\\astap_d20_star_database\\current\"",
         "if (Test-Path $SrcDbDir) {",
         "    info \"Linking *.1476 files from $SrcDbDir\"",
         "    Get-ChildItem -Path $SrcDbDir -Filter '*.1476' -File | ForEach-Object {",
