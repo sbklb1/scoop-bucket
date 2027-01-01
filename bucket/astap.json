@@ -28,6 +28,19 @@
             "Astrometric stacking program"
         ]
     ],
+    "post_install": [
+        "info 'Setting up symbolic links from D20 star database...'",
+        "$SrcDbDir = \"$dir\\..\\..\\d20\\current\"",
+        "if (Test-Path $SrcDbDir) {",
+        "    info \"Linking *.1476 files from $SrcDbDir\"",
+        "    Get-ChildItem -Path $SrcDbDir -Filter '*.1476' -File | ForEach-Object {",
+        "        $TgtFileLinkPath = Join-Path -Path $dir -ChildPath $_.Name",
+        "        New-Item -ItemType SymbolicLink -Path $TgtFileLinkPath -Target $_.FullName -Force | Out-Null",
+        "    }",
+        "} else {",
+        "    warn \"D20 database path not found at $SrcDbDir - skipping symlinks.\"",
+        "}"
+    ],
     "checkver": {
         "url": "https://www.hnsky.org/astap.htm",
         "regex": "ASTAP_installer.*_?v(\\d+\\.\\d+\\.\\d+)"
