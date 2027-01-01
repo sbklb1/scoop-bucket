@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
+    "$schema": "https://githubusercontent.com",
     "##": "prefer the exe version as is more complete than basic zip",
     "version": "2027.01.01",
     "description": "astronomical stacking program, plate solver, and fits file viewer",
@@ -8,11 +8,11 @@
     "notes": "Recommend install STAR database, such as smaller D05 or D20, large D50, or very large D80, or other databases depending on use case.",
     "architecture": {
         "64bit": {
-            "url": "https://www.hnsky.org/astap_setup.exe",
+            "url": "https://hnsky.org",
             "hash": "a910202d528cdb4770d799c3bcfd27d9fbd07a9e89535bd9a80297b86ec13edc"
         },
         "32bit": {
-            "url": "https://www.hnsky.org/astapwin32.zip",
+            "url": "https://hnsky.org",
             "hash": "2ea8383c9282c738556ace78abe6ba94edbb4791f9a2c1f815bb1be5e9b69848"
         }
     },
@@ -36,10 +36,17 @@
         "architecture": {
             "64bit": {
                 "url": "https://www.hnsky.org/astap_setup.exe"
+                "hash": {
+                    "mode": "download"
+                }
             },
             "32bit": {
                 "url": "https://www.hnsky.org/astapwin32.zip"
+                "hash": {
+                    "mode": "download"
+                }
             }
         }
     }
 }
+
