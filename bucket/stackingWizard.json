@@ -13,8 +13,8 @@
     },
     "bin": "StackingWizard.exe",
     "checkver": {
-        "url": "https://githubusercontent.com",
-        "regex": "(?s)\"build_date\":\\s*\"\\s*(?<build>[\\d-]+)\".*?\"version\":\\s*\"\\s*(?<ver>[\\d.]+)\"",
+        "url": "https://raw.githubusercontent.com/lukomaticoYT/astrowizard-site/refs/heads/main/stackingwizard/version.json",
+        "regex": "(?s)\"build_date\":\\s*\"(?<build>[\\d-]+)\".*?\"version\":\\s*\"(?<ver>[\\d.]+)\"",
         "replace": "${ver}-${build}"
     },
     "autoupdate": {
@@ -24,8 +24,9 @@
             }
         },
         "hash": {
-            "url": "https://githubusercontent.com",
-            "regex": "\"windows\":\\s*\"\\s*([a-fA-F0-9]{64})\""
+            "url": "https://raw.githubusercontent.com/lukomaticoYT/astrowizard-site/refs/heads/main/stackingwizard/version.json",
+            "regex": "\"windows\":\\s*\"([a-fA-F0-9]{64})\""
         }
     }
 }
+
