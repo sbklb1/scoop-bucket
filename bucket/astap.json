@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://www.hnsky.org/astap_setup.exe",
-            "hash": "23fa1019a7dee3063a6e1685634c7ff2ddc03d75d95b789c41e1121aa66af0dc"
+            "hash": "a910202d528cdb4770d799c3bcfd27d9fbd07a9e89535bd9a80297b86ec13edc"
         },
         "32bit": {
             "url": "https://www.hnsky.org/astapwin32.zip",
